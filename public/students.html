@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Students - Financial Management System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <h1>Financial Management System</h1>
+    <ul>
+      <li><a href="index.html">Dashboard</a></li>
+      <li><a href="students.html" class="active">Students</a></li>
+      <li><a href="contributions.html">Contributions</a></li>
+      <li><a href="expenses.html">Expenses</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Student Management</h2>
+    
+    <div class="form-section">
+      <h3>Add New Student</h3>
+      <form id="studentForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="text" id="roll_no" placeholder="Roll Number" required>
+        <input type="text" id="hostel" placeholder="Hostel" required>
+        <input type="text" id="contact" placeholder="Contact" required>
+        <select id="role" required>
+          <option value="student">Student</option>
+          <option value="admin">Admin</option>
+        </select>
+        <button type="submit">Add Student</button>
+      </form>
+    </div>
+
+    <div class="section">
+      <h3>All Students</h3>
+      <div id="message"></div>
+      <table id="studentsTable">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Roll No</th>
+            <th>Hostel</th>
+            <th>Contact</th>
+            <th>Role</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="studentsTableBody">
+          <tr>
+            <td colspan="6">Loading...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="students.js"></script>
+</body>
+</html>
